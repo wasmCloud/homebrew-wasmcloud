@@ -8,16 +8,16 @@ class Wash < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.14.1/wash-x86_64-apple-darwin"
-      sha256 "9f21c2005de457781acc35a5c43c7ac4139fb3e82d3a7aff4e77a20f52fa5a9a"
+      url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.15.0/wash-x86_64-apple-darwin"
+      sha256 "36370f50582b3aa71936f192b8fa8b2d31be8a6835480638407043fd67e48807"
 
       define_method(:install) do
         bin.install "wash-x86_64-apple-darwin" => "wash"
       end
     end
     on_arm do
-      url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.14.1/wash-aarch64-apple-darwin"
-      sha256 "236744818e18b246df9bcc731d53b55f5e9a24c848fce4b3ed38e9e992928303"
+      url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.15.0/wash-aarch64-apple-darwin"
+      sha256 "e97c3ed791d5e82be9afc49d512c7f76bf3cec149d7c7d8e605d6b981d208d7d"
 
       define_method(:install) do
         bin.install "wash-aarch64-apple-darwin" => "wash"
@@ -28,8 +28,8 @@ class Wash < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.14.1/wash-x86_64-unknown-linux-gnu"
-        sha256 "328e17d84b9a22ec917e4b9c32bd207a5ca0d763340f55fc1bcfb3477925c05b"
+        url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.15.0/wash-x86_64-unknown-linux-gnu"
+        sha256 "2781cf16983910e102e45444abd0c1c0745f254b556a436f46dd8a1e9c3869cd"
 
         define_method(:install) do
           bin.install "wash-x86_64-unknown-linux-gnu" => "wash"
@@ -38,8 +38,8 @@ class Wash < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.14.1/wash-aarch64-unknown-linux-gnu"
-        sha256 "554b7852cd7fed121a8dd8d834e52609a9fc709436c3020242c9ce0d28bd805e"
+        url "https://github.com/wasmCloud/wasmCloud/releases/download/v2.15.0/wash-aarch64-unknown-linux-gnu"
+        sha256 "8bae2c6755c70639708c44f1fedaa52d1692c9fd74096c56d3f103803c6ea8e0"
 
         define_method(:install) do
           bin.install "wash-aarch64-unknown-linux-gnu" => "wash"
